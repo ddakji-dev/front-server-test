@@ -1,6 +1,6 @@
 // 백엔드 API 클라이언트 — window.api 로 전역 노출
 window.api = (function () {
-  const BASE = 'http://localhost:8000/api';
+  const BASE = 'https://famous-blowfish-plainly.ngrok-free.app/api';
 
   async function request(method, path, body) {
     const res = await fetch(`${BASE}${path}`, {
